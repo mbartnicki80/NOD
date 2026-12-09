@@ -1,0 +1,64 @@
+CEL ZADANIA
+Przygotowanie i analiza zestawu danych do treningu modelu ML, z naciskiem na identyfikację i naprawę problemów w danych rzeczywistych.
+
+DATASET
+Wykorzystać dowolny dataset znaleziony na Kaggle poprzez kagglehub. Wymagania minimalne:
+
+Minimum 500 obserwacji (wierszy)
+Minimum 4 zmienne (kolumny)
+Dataset musi zawierać zarówno zmienne numeryczne jak i kategoryczne
+W sprawozdaniu podać: nazwę datasetu, źródło, liczbę wierszy i kolumn
+ 
+WYMAGANIA ZADANIA
+CZĘŚĆ 1: Eksploracja i Raportowanie
+
+1.1. Analiza struktury danych:
+
+Identyfikacja typów zmiennych (numeryczne/kategoryczne/datetime)
+Statystyki opisowe dla każdej kolumny
+Macierz korelacji dla zmiennych numerycznych
+Analiza: jak zmienne wpływają na główną kolumnę (target) i na siebie nawzajem?
+Identyfikacja potencjalnych problemów multikolinearności
+1.2. Analiza brakujących danych i duplikatów:
+
+Wizualizacja brakujących danych (heatmapa, bar plot)
+Klasyfikacja braków: MCAR/MAR/MNAR z uzasadnieniem
+Utworzenie DataFrame z procentem braków per kolumna
+Analiza duplikatów: procentowy stosunek ilości danych oryginalnych do duplikatów
+CZĘŚĆ 2: Czyszczenie i Naprawa
+
+2.1. Obsługa wartości brakujących:
+
+Imputacja median/mean dla zmiennych numerycznych
+Imputacja modą dla kategorycznych
+Usunięcie kolumn z >60% braków
+Uzasadnienie wyboru każdej strategii w komentarzach
+Porównanie różnych metod imputacji dla wybranej kolumny
+2.2. Wykrywanie i obsługa outlierów:
+
+Zastosowanie metody IQR dla zmiennych numerycznych
+Opcjonalnie: metoda Z-score lub Isolation Forest
+Wizualizacja przed/po usunięciu outlierów (box plot, scatter plot)
+Uzasadniona decyzja: capping vs usunięcie
+Analiza wpływu outlierów na statystyki opisowe
+2.3. Feature Engineering - utworzyć minimum 1 nową kolumnę:
+
+kolumny powinny logicznie wynikać z istniejących danych
+Przykłady: ratio dwóch kolumn, binning zmiennych ciągłych, agregacje, interakcje
+Uzasadnienie dlaczego nowe kolumny mogą być wartościowe
+Analiza korelacji nowych kolumny z targetem
+CZĘŚĆ 3: Walidacja i Wizualizacja
+
+3.1. Kontrola jakości:
+
+Sprawdzenie i usunięcie duplikatów (z uzasadnieniem metody)
+Walidacja zakresów wartości (czy są sensowne dla domeny?)
+Test normalności rozkładu dla kluczowych zmiennych numerycznych (Shapiro-Wilk, Q-Q plot)
+Sprawdzenie spójności danych między kolumnami
+3.2. Wizualizacje - wykonać minimum 4 wykresy:
+
+Distribution plot dla najważniejszych zmiennych (przed/po transformacji)
+Correlation heatmap (przed/po feature engineering)
+Box plot lub violin plot dla wykrywania outlierów
+Scatter plot lub pair plot dla relacji między zmiennymi
+Wszystkie wykresy umieścić w sprawozdaniu z opisem wniosków
